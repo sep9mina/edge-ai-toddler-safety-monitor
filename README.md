@@ -3,6 +3,8 @@
 ## 綠色永續創意商品設計組（大專院校組）**  
 ### 參賽編號：A1-009
 
+<img width="2730" height="1536" alt="Gemini_Generated_Image_tmq3citmq3citmq3" src="https://github.com/user-attachments/assets/5fd7676b-2f77-480a-a77d-8e44fa500783" />
+
 ### ---
 
 ## 專案簡介 (Project Overview)
@@ -24,6 +26,9 @@
 ---
 
 ## 系統架構與技術亮點 (System Architecture & Tech Stack)
+
+<img width="2752" height="1536" alt="Gemini_Generated_Image_7mhvwl7mhvwl7mhv" src="https://github.com/user-attachments/assets/ba85e2d4-5318-40a2-9e9c-f6e1c4f2a7f5" />
+
 
 本系統秉持「即時性優先於模型複雜度」的工程設計原則，針對一般家用舊設備進行效能與防誤報優化：
 
