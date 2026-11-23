@@ -3,11 +3,13 @@
 ## 綠色永續創意商品設計組（大專院校組）**  
 ### 參賽編號：A1-009
 
-<img width="2730" height="1536" alt="Gemini_Generated_Image_tmq3citmq3citmq3" src="https://github.com/user-attachments/assets/5fd7676b-2f77-480a-a77d-8e44fa500783" />
+<img width="4968" height="7022" alt="Panasonic" src="https://github.com/user-attachments/assets/6b23c087-e830-4f58-b920-c25fc918d5b5" />
 
 ### ---
 
 ## 專案簡介 (Project Overview)
+
+<img width="2730" height="1536" alt="Gemini_Generated_Image_tmq3citmq3citmq3" src="https://github.com/user-attachments/assets/5fd7676b-2f77-480a-a77d-8e44fa500783" />
 
 ### 在雙薪家庭普及與居家多工照護的日常中，1～3 歲學步期幼童具備高度自主行動與攀爬能力，照顧者即使僅短暫轉身處理家務，也可能面臨幼童誤闖廚房熱源、窗台或樓梯口的風險。現有市售嬰兒監視器多偏重嬰兒床靜態監控與「事後手機推播」，從危險發生到家長趕赴現場仍存在關鍵數秒落差。
 
