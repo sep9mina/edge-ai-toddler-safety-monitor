@@ -1,0 +1,12 @@
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+# ByteTrack tracker defaults for mode="track"
+# Docs: https://docs.ultralytics.com/modes/track
+
+tracker_type: bytetrack # (str) Tracker backend: bytetrack
+track_high_thresh: 0.25 # (float) First-stage match threshold; raise for cleaner tracks, lower to keep more
+track_low_thresh: 0.1 # (float) Second-stage threshold for low-score matches; balances recovery vs drift
+new_track_thresh: 0.15 # (float) 原本 0.25；玩偶（展示模式）信心常在 0.15~0.25，被手擋住跟丟後要能重新開 ID，Re-ID 才接得回來。一般模式偵測門檻 0.25，不受影響
+track_buffer: 90 # (int) 原本 30；玩偶或靜止的小孩信心分數會上下跳，拉長到 90 幀，短暫漏偵測不會被換成新 ID
+match_thresh: 0.8 # (float) Association similarity threshold (IoU/cost); tune with detector quality
+fuse_score: True # (bool) Fuse detection score with motion/IoU for matching; stabilizes weak detections
