@@ -1,0 +1,2 @@
+# ESP32 的 Wi-Fi 帳號密碼（倉庫是公開的，絕不上傳）
+esp32/**/wifi_secrets.h
